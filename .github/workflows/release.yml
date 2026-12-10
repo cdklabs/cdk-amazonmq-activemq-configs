@@ -50,7 +50,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
       - name: Setup Node.js
         id: setup_node_js
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
         with:
           node-version: lts/*
           package-manager-cache: false
@@ -245,7 +245,7 @@ jobs:
       contents: write
     if: ${{ !cancelled() && !failure() && needs.cdklabs-cdk-amazonmq-activemq-config-v5-15-16_release.result == 'success' }}
     steps:
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: lts/*
           package-manager-cache: false
@@ -280,7 +280,7 @@ jobs:
     environment: release
     if: ${{ !cancelled() && !failure() && needs.cdklabs-cdk-amazonmq-activemq-config-v5-15-16_release.result == 'success' }}
     steps:
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: lts/*
           package-manager-cache: false
@@ -316,7 +316,7 @@ jobs:
         with:
           distribution: corretto
           java-version: "11"
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: lts/*
           package-manager-cache: false
@@ -351,7 +351,7 @@ jobs:
     environment: release
     if: ${{ !cancelled() && !failure() && needs.cdklabs-cdk-amazonmq-activemq-config-v5-15-16_release.result == 'success' }}
     steps:
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: lts/*
           package-manager-cache: false
@@ -384,7 +384,7 @@ jobs:
     environment: release
     if: ${{ !cancelled() && !failure() && needs.cdklabs-cdk-amazonmq-activemq-config-v5-15-16_release.result == 'success' }}
     steps:
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: lts/*
           package-manager-cache: false
@@ -444,7 +444,7 @@ jobs:
       contents: write
     if: ${{ !cancelled() && !failure() && needs.cdklabs-cdk-amazonmq-activemq-config-v5-16-7_release.result == 'success' }}
     steps:
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: lts/*
           package-manager-cache: false
@@ -479,7 +479,7 @@ jobs:
     environment: release
     if: ${{ !cancelled() && !failure() && needs.cdklabs-cdk-amazonmq-activemq-config-v5-16-7_release.result == 'success' }}
     steps:
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: lts/*
           package-manager-cache: false
@@ -515,7 +515,7 @@ jobs:
         with:
           distribution: corretto
           java-version: "11"
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: lts/*
           package-manager-cache: false
@@ -550,7 +550,7 @@ jobs:
     environment: release
     if: ${{ !cancelled() && !failure() && needs.cdklabs-cdk-amazonmq-activemq-config-v5-16-7_release.result == 'success' }}
     steps:
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: lts/*
           package-manager-cache: false
@@ -583,7 +583,7 @@ jobs:
     environment: release
     if: ${{ !cancelled() && !failure() && needs.cdklabs-cdk-amazonmq-activemq-config-v5-16-7_release.result == 'success' }}
     steps:
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: lts/*
           package-manager-cache: false
@@ -643,7 +643,7 @@ jobs:
       contents: write
     if: ${{ !cancelled() && !failure() && needs.cdklabs-cdk-amazonmq-activemq-config-v5-17-6_release.result == 'success' }}
     steps:
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: lts/*
           package-manager-cache: false
@@ -678,7 +678,7 @@ jobs:
     environment: release
     if: ${{ !cancelled() && !failure() && needs.cdklabs-cdk-amazonmq-activemq-config-v5-17-6_release.result == 'success' }}
     steps:
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: lts/*
           package-manager-cache: false
@@ -714,7 +714,7 @@ jobs:
         with:
           distribution: corretto
           java-version: "11"
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: lts/*
           package-manager-cache: false
@@ -749,7 +749,7 @@ jobs:
     environment: release
     if: ${{ !cancelled() && !failure() && needs.cdklabs-cdk-amazonmq-activemq-config-v5-17-6_release.result == 'success' }}
     steps:
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: lts/*
           package-manager-cache: false
@@ -782,7 +782,7 @@ jobs:
     environment: release
     if: ${{ !cancelled() && !failure() && needs.cdklabs-cdk-amazonmq-activemq-config-v5-17-6_release.result == 'success' }}
     steps:
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: lts/*
           package-manager-cache: false
@@ -842,7 +842,7 @@ jobs:
       contents: write
     if: ${{ !cancelled() && !failure() && needs.cdklabs-cdk-amazonmq-activemq-config-v5-18-4_release.result == 'success' }}
     steps:
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: lts/*
           package-manager-cache: false
@@ -877,7 +877,7 @@ jobs:
     environment: release
     if: ${{ !cancelled() && !failure() && needs.cdklabs-cdk-amazonmq-activemq-config-v5-18-4_release.result == 'success' }}
     steps:
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: lts/*
           package-manager-cache: false
@@ -913,7 +913,7 @@ jobs:
         with:
           distribution: corretto
           java-version: "11"
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: lts/*
           package-manager-cache: false
@@ -948,7 +948,7 @@ jobs:
     environment: release
     if: ${{ !cancelled() && !failure() && needs.cdklabs-cdk-amazonmq-activemq-config-v5-18-4_release.result == 'success' }}
     steps:
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: lts/*
           package-manager-cache: false
@@ -981,7 +981,7 @@ jobs:
     environment: release
     if: ${{ !cancelled() && !failure() && needs.cdklabs-cdk-amazonmq-activemq-config-v5-18-4_release.result == 'success' }}
     steps:
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: lts/*
           package-manager-cache: false
@@ -1041,7 +1041,7 @@ jobs:
       contents: write
     if: ${{ !cancelled() && !failure() && needs.cdklabs-cdk-amazonmq-activemq-config-v5-19-1_release.result == 'success' }}
     steps:
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: lts/*
           package-manager-cache: false
@@ -1076,7 +1076,7 @@ jobs:
     environment: release
     if: ${{ !cancelled() && !failure() && needs.cdklabs-cdk-amazonmq-activemq-config-v5-19-1_release.result == 'success' }}
     steps:
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: lts/*
           package-manager-cache: false
@@ -1112,7 +1112,7 @@ jobs:
         with:
           distribution: corretto
           java-version: "11"
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: lts/*
           package-manager-cache: false
@@ -1147,7 +1147,7 @@ jobs:
     environment: release
     if: ${{ !cancelled() && !failure() && needs.cdklabs-cdk-amazonmq-activemq-config-v5-19-1_release.result == 'success' }}
     steps:
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: lts/*
           package-manager-cache: false
@@ -1180,7 +1180,7 @@ jobs:
     environment: release
     if: ${{ !cancelled() && !failure() && needs.cdklabs-cdk-amazonmq-activemq-config-v5-19-1_release.result == 'success' }}
     steps:
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: lts/*
           package-manager-cache: false

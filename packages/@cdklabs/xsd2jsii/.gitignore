@@ -41,4 +41,4 @@ junit.xml
 /lib
 /dist/
 !/.eslintrc.json
-!/.eslintrc.js
+!/.eslintrc.cjs
